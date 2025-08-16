@@ -1,0 +1,242 @@
+:root {
+  --main-color: #565e6cff;
+  --back-color: #fafafbff;
+  --hover-color: #3175b4ff;
+} /*
+
+
+
+ */
+
+body {
+  font-family: "Epilogue", sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: var(--back-color);
+  padding: 15px 0;
+}
+.navbar .navbar-toggler {
+  color: var(--main-color);
+  font-size: 25px;
+  border-color: white;
+}
+
+.navbar .navbar-toggler[aria-expanded="true"] {
+  border-color: var(--hover-color);
+}
+.navbar .nav-link {
+  color: var(--main-color);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover
+/* ,.navbar .nav-link.active*/ {
+  color: var(--hover-color);
+}
+
+.navbar-brand {
+  color: var(--hover-color) !important;
+}
+
+.btn {
+  border-radius: 20px;
+  font-weight: 600;
+}
+.navbar .btn-two {
+  background-color: var(--hover-color);
+  color: #fff;
+}
+/* end nav */
+/* start landing */
+.landing {
+  background-image: url("../img/Selection\ \(1\).png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: calc(100vh - 74.81px);
+}
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+@media (max-width: 768px) {
+  .avatar {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.landing .hero-title {
+  font-size: 120px;
+  font-weight: 800;
+  color: #171a1fff;
+}
+
+@media (max-width: 768px) {
+  .landing .hero-title {
+    font-size: 60px;
+    font-weight: 500;
+    color: #171a1fff;
+  }
+}
+.landing .hero-subtitle {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .landing .hero-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+  }
+}
+
+.landing .btn-main {
+  background-color: var(--hover-color);
+  color: #fff;
+}
+
+.landing .btn-main:hover,
+.navbar .btn-two:hover {
+  background-color: #204d76ff;
+}
+/* end landing */
+/* start about */
+.about .about-para {
+  font-size: 18px;
+  font-weight: 400;
+}
+/* .about .about-heading {
+  font-size: 48px;
+
+  font-weight: 700;
+} */
+
+
+.about .btn-main:hover {
+  background-color: #204d76ff;
+}
+/* end about */
+
+/*start projects*/
+
+.projects .card .btn {
+  background-color: var(--hover-color);
+  color: #fff;
+  width: 220px;
+}
+.projects .card .btn:hover {
+  background-color: #204d76ff;
+}
+
+
+/* .projects .projects-heading {
+  font-size: 48px;
+
+  font-weight: 700;
+} */
+/*end projects*/
+
+
+
+.my-skills {
+    background-color: var(--back-color);
+}
+
+.my-skills .card {
+    border-radius: 1rem;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #343a40;
+}
+
+.list-unstyled li {
+    font-size: 1.1rem;
+    color: #495057;
+}
+
+.list-unstyled li i {
+    color: #0d6efd; }
+
+.list-unstyled i {
+    font-size: 1.25rem;
+    width: 25px; 
+    text-align: center;
+}
+.my-skills .skills-icon,
+.my-skills .card-title{
+    color: var(--hover-color);
+}
+
+
+
+
+
+
+/* start contact */
+        .contact-section {
+      background:var(--back-color);
+      padding: 60px 0;
+    }
+    .contact-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      padding: 30px;
+      text-align: center;
+    }
+    .contact-card h2 {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .contact-info {
+      list-style: none;
+      padding: 0;
+    }
+    .contact-info li {
+      margin: 15px 0;
+      font-size: 16px;
+    }
+    .contact-info i {
+      color: #0d6efd;
+      margin-right: 10px;
+    }
+    .btn-custom {
+      margin-top: 20px;
+      border-radius: 30px;
+      padding: 10px 25px;
+    }
+    .contact-section .contact-card .btn {
+  background-color: var(--hover-color);
+  color: #fff;
+}
+  .contact-section .contact-card .btn:hover {
+  background-color: #204d76ff;
+}
+  .contact-section .contact-card ul li a{
+    text-decoration: none;
+    color: var(--hover-color);
+  }
+   .contact-section .contact-card ul li a:hover{
+    color: #204d76ff;
+   }
+
+    /* end contact */

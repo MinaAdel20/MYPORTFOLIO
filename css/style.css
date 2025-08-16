@@ -1,0 +1,440 @@
+/*/* navbar*/
+/* Container */
+.container {
+  position: absolute; 
+  top: 0px; 
+  left: 0px; 
+  width: 1440px; 
+  height: 64px; 
+  background: #FFFFFFFF; /* white */
+  border-radius: 0px 0px 0px 0px; 
+  box-shadow: 0px 0px 1px #171a1f12, 0px 0px 2px #171a1f1F; /* shadow-xs */
+}
+
+/* Header Menu */
+.header-menu {
+  position: absolute; 
+  top: 22px; 
+  left: 135px; 
+  width: 250px; 
+  height: 22px; 
+  display: flex; 
+  align-items: center; 
+  font-family: Inter; /* Body */
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 400; 
+  opacity: 1; 
+}
+/* Header Menu - Item */
+.header-menu .header-menu-item {
+  padding: 0px 12px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  color: #565E6CFF; /* neutral-600 */
+  background: #000000FF; /* transparent */
+  border-radius: 0px; 
+  cursor: pointer; 
+  white-space: nowrap; 
+}
+/* Header Menu - Selected item */
+.header-menu .header-menu-item.selected {
+  position: relative; 
+  font-weight: 700; 
+  color: #636AE8FF; /* primary-500 */
+  background: #000000FF; /* transparent */
+}
+/* Header Menu - Selected item */
+.header-menu .header-menu-item.selected:hover:active {
+  color: #636AE8FF; /* primary-500 */
+  background: #000000FF; /* transparent */
+}
+/* Header menu item 1 */
+.header-menu .header-menu-item:nth-child(1) {
+  font-family: Open Sans; 
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 600; 
+  color: #3175B4FF; 
+}
+/* Header menu item 2 */
+.header-menu .header-menu-item:nth-child(2) {
+  font-family: Open Sans; 
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 400; 
+  color: #171A1FFF; /* neutral-900 */
+}
+/* Header menu item 3 */
+.header-menu .header-menu-item:nth-child(3) {
+  font-family: Open Sans; 
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 400; 
+  color: #171A1FFF; /* neutral-900 */
+}
+/* Header menu item 4 */
+.header-menu .header-menu-item:nth-child(4) {
+  font-family: Open Sans; 
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 400; 
+  color: #171A1FFF; /* neutral-900 */
+}
+
+/* Button */
+.button {
+  position: absolute; 
+  top: 12px; 
+  left: 1187px; 
+  width: 104.96875px; 
+  height: 40px; 
+  padding: 0 12px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-family: Open Sans; 
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 500; 
+  color: #171A1FFF; /* neutral-900 */
+  background: #FFFFFFFF; /* white */
+  opacity: 1; 
+  border-radius: 6px; 
+  border-width: 1px; 
+  border-color: #DEE1E6FF; /* neutral-300 */
+  border-style: solid; 
+  gap: 8px; 
+}
+.button .icon {
+  width: 16px; 
+  height: 16px; 
+  fill: #171A1FFF; /* neutral-900 */
+}
+/* Hover */
+.button:hover {
+  color: #171A1FFF; /* neutral-900 */
+  background: #FFFFFFFF; /* white */
+}
+/* Pressed */
+.button:hover:active {
+  color: #171A1FFF; /* neutral-900 */
+  background: #FFFFFFFF; /* white */
+}
+/* Disabled */
+.button:disabled {
+  opacity: 0.4; 
+}
+
+
+
+/* Button */
+.button {
+  position: absolute; 
+  top: 12px; 
+  left: 1300px; 
+  width: 115.0625px; 
+  height: 40px; 
+  padding: 0 12px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-family: Open Sans; 
+  font-size: 14px; 
+  line-height: 22px; 
+  font-weight: 500; 
+  color: #171A1FFF; /* neutral-900 */
+  background: #FFFFFFFF; /* white */
+  opacity: 1; 
+  border-radius: 6px; 
+  border-width: 1px; 
+  border-color: #DEE1E6FF; /* neutral-300 */
+  border-style: solid; 
+  gap: 8px; 
+}
+.button .icon {
+  width: 16px; 
+  height: 16px; 
+  fill: #171A1FFF; /* neutral-900 */
+}
+/* Hover */
+.button:hover {
+  color: #171A1FFF; /* neutral-900 */
+  background: #FFFFFFFF; /* white */
+}
+/* Pressed */
+.button:hover:active {
+  color: #171A1FFF; /* neutral-900 */
+  background: #FFFFFFFF; /* white */
+}
+/* Disabled */
+.button:disabled {
+  opacity: 0.4; 
+}
+
+
+
+/* Container 9 */
+.container {
+  position: absolute; 
+  top: 0px; 
+  left: 0px; 
+  width: 1440px; 
+  height: 900px; 
+  background: #FFFFFF99; /* white */
+  border-radius: 0px 0px 0px 0px; 
+}
+
+/* Avatar */
+.avatar {
+  position: absolute; 
+  top: 184px; 
+  left: 620px; 
+  width: 200px; 
+  height: 200px; 
+  background: #E4F0FBFF; 
+  opacity: 1; 
+  overflow: hidden; 
+  border-radius: 100px; 
+}
+.avatar img {
+  width: 200px; 
+  height: 200px; 
+}
+.avatar .badge {
+  width: 50px; 
+  height: 50px; 
+  border-radius: 25px; 
+}
+.avatar.active .badge {
+  background: #000000FF; /* transparent */
+  opacity: 0; 
+  border-width: 1.5px; 
+  border-color: #FFFFFFFF; 
+}
+.avatar.inactive .badge {
+  background: #000000FF; /* transparent */
+  opacity: 0; 
+  border-width: 1.5px; 
+  border-color: #FFFFFFFF; 
+}
+.avatar.idle .badge {
+  background: #000000FF; /* transparent */
+  opacity: 0; 
+  border-width: 1.5px; 
+  border-color: #FFFFFFFF; 
+}
+.avatar.do_not_disturb .badge {
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-size: 50px; 
+  line-height: 50px; 
+  color: #FFFFFFFF; /* white */
+  background: #000000FF; /* transparent */
+  opacity: 0; 
+  border-width: 1.5px; 
+  border-color: #FFFFFFFF; 
+}
+/* john doe */
+.text {
+  position: absolute; 
+  top: 390px; 
+  left: 333px; 
+  font-family: Montserrat; 
+  font-size: 160px; 
+  line-height: 160px; 
+  font-weight: 800; 
+  color: #171A1FFF; /* neutral-900 */
+}
+/* FULL stack*/
+.text {
+  position: absolute; 
+  top: 583px; 
+  left: 421px; 
+  font-family: Montserrat; 
+  font-size: 30px; 
+  line-height: 36px; 
+  font-weight: 500; 
+  color: #565D6DFF; 
+}
+
+
+
+/* hero Button */
+.button {
+  position: absolute; 
+  top: 668px; 
+  left: 564px; 
+  width: 311.5px; 
+  height: 48px; 
+  padding: 0 12px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-family: Montserrat; 
+  font-size: 20px; 
+  line-height: 30px; 
+  font-weight: 600; 
+  color: #FFFFFFFF; /* white */
+  background: #3175B4FF; 
+  opacity: 1; 
+  border: none; 
+  border-radius: 9999px; 
+  box-shadow: 0px 0px 1px #171a1f12, 0px 0px 2px #171a1f1F; /* shadow-xs */
+  gap: 20px; 
+}
+.button .icon {
+  width: 24px; 
+  height: 24px; 
+  fill: #FFFFFFFF; /* white */
+}
+/* Hover */
+.button:hover {
+  color: #FFFFFFFF; /* white */
+  background: #204D76FF; 
+}
+/* Pressed */
+.button:hover:active {
+  color: #FFFFFFFF; /* white */
+  background: #14304AFF; 
+}
+/* Disabled */
+.button:disabled {
+  opacity: 0.4; 
+}
+/* <img src="./img/Selection (1).png" alt="">
+    <img src="./img/my-image2.png" alt=""> */
+/* https://github.com/MinaAdel20 */
+/* www.linkedin.com/in/mina-adel-7233422b7 */
+/* Mina Adel 
+Front End Developer */
+
+
+
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: url('./img/Selection (1).png') no-repeat center center/cover;
+  color: #171A1F;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  height: 64px;
+  background: #fff;
+  box-shadow: 0 0 1px #171a1f12, 0 0 2px #171a1f1F;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #3175B4;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 400;
+  color: #171A1F;
+  font-size: 14px;
+}
+
+.nav-links a.active {
+  font-weight: 600;
+  color: #636AE8;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: 1px solid #DEE1E6;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #171A1F;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #f1f1f1;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 64px; /* عشان الـ navbar fixed */
+}
+
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin: 1rem 0 2rem;
+  color: #565D6D;
+}
+
+.hero-btn {
+  background: #3175B4;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.hero-btn:hover {
+  background: #204D76;
+}
