@@ -56,7 +56,8 @@ body {
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
-  height: calc(100vh - 74.81px);
+  transform: scale(1.033);
+ min-height:calc(100vh - 74.81px);
 }
 .avatar {
   width: 200px;
